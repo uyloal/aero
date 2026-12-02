@@ -21,7 +21,4 @@ export const ROUTING_MAP: RoutingMap = {
   ai: 'AI 服务',
   proxy: '选择代理',
   direct: '自动直连',
-  sg: 'SG 新加坡',
-  us: 'US 美国',
-  eu: 'EU 欧洲'
 }

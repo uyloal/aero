@@ -33,6 +33,18 @@ export const MANUAL_RULES_BEFORE: readonly ManualRule<TargetName>[] = [
   'DOMAIN-SUFFIX,tailscale.io,DIRECT',
   'IP-CIDR,100.64.0.0/10,DIRECT,no-resolve',
   'IP-CIDR6,fd7a:115c:a1e0::/48,DIRECT,no-resolve',
+
+  // Bark
+  "DOMAIN-SUFFIX,day.app,选择代理",
+  // Cloudflared
+  'DST-PORT,7844,DIRECT',
+  'DOMAIN-SUFFIX,argotunnel.com,DIRECT',
+  'DOMAIN-SUFFIX,cftunnel.com,DIRECT',
+  'DOMAIN-SUFFIX,cfargotunnel.com,DIRECT',
+  'IP-CIDR,198.41.192.0/24,DIRECT,no-resolve',
+  'IP-CIDR,198.41.200.0/24,DIRECT,no-resolve',
+  'IP-CIDR6,2606:4700:a0::/48,DIRECT,no-resolve',
+  'IP-CIDR6,2606:4700:a8::/48,DIRECT,no-resolve'
 ] as const
 
 /**

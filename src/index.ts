@@ -28,7 +28,7 @@ async function main(): Promise<void> {
   logger.success(`规则集：${first.providerCount} 个 rule-provider`)
 
   // Phase 3: Release notes — 生成 GitHub Release 说明
-  const repoSlug = process.env.GITHUB_REPO_SLUG || 'OWNER/REPO'
+  const repoSlug = process.env.GITHUB_REPO_SLUG || 'uyloal/aero'
   await generateReleaseNotes(manifest, repoSlug)
 }
 

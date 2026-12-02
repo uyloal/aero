@@ -154,11 +154,13 @@ export interface ProxyNodeBase<DialerProxy extends string = string> {
   smux?: SmuxConfig
 }
 
+export type Alpn = 'h2' | 'http/1.1' | 'h3'
 export interface TlsFields {
   tls?: boolean
   sni?: string
   servername?: string
   fingerprint?: string
+  alpn?: Alpn[]
   'client-fingerprint'?: 'chrome' | 'firefox' | 'safari' | 'ios' | 'android' | 'edge' | '360' | 'qq' | 'random'
   'skip-cert-verify'?: boolean
   certificate?: string
@@ -501,7 +503,7 @@ export interface MihomoConfig {
 
 /**
  * 自定义规则类型 (rules.ts 中的单条规则)
- * 格式为: TYPE,VALUE,TARGET 或 TYPE,VALUE,PARAMS,TARGET
+ * 格式为：TYPE,VALUE,TARGET 或 TYPE,VALUE,PARAMS,TARGET
  */
 export type ManualRule<Target extends string> =
   | `MATCH,${Target}`

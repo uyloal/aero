@@ -114,7 +114,11 @@ export const DNS_CONFIG: DnsConfig = {
     '2002::/16',
     'fc00::/7',
     'fe80::/10',
-    'ff00::/8'
+    'ff00::/8',
+    // Cloudflared
+    "+.argotunnel.com",
+    "+.cftunnel.com",
+    "+.cfargotunnel.com"
   ],
   'default-nameserver': [
     '223.5.5.5',

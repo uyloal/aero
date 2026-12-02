@@ -74,11 +74,6 @@ export const PIPELINE_CONFIG = {
       { id: 'bm7-speedtest', url: bm7('Speedtest') },
       { id: 'bm7-wikipedia', url: bm7('Wikipedia') },
       { id: 'bm7-tiktok', url: bm7('TikTok') },
-      {
-        id: 'apns',
-        url: 'https://raw.githubusercontent.com/QuixoticHeart/rule-set/refs/heads/ruleset/meta/apns.list',
-        format: 'list'
-      }
     ]
   },
   direct: {
@@ -95,23 +90,29 @@ export const PIPELINE_CONFIG = {
       { id: 'bm7-gov-cn', url: bm7('GovCN') },
       { id: 'bm7-wechat', url: bm7('WeChat') },
       { id: 'bm7-wetype', url: bm7('WeType') },
-      { id: 'bm7-apple', url: bm7('Apple') }
-    ]
-  },
-  sg: {
-    sources: [{ id: 'bm7-telegram-sg', url: bm7('TelegramSG') }]
-  },
-  us: {
-    sources: [
-      { id: 'bm7-telegram-us', url: bm7('TelegramUS') },
+      { id: 'bm7-apple', url: bm7('Apple') },
+       { id: 'bm7-telegram-us', url: bm7('TelegramUS') },
       { id: 'bm7-hbo-usa', url: bm7('HBOUSA') },
       { id: 'bm7-hulu-usa', url: bm7('HuluUSA') },
-      { id: 'bm7-us-media', url: bm7('USMedia') }
+      { id: 'bm7-us-media', url: bm7('USMedia') },
+      { id: 'bm7-telegram-sg', url: bm7('TelegramSG') },
+      { id: 'bm7-telegram-nl', url: bm7('TelegramNL') }
     ]
   },
-  eu: {
-    sources: [{ id: 'bm7-telegram-nl', url: bm7('TelegramNL') }]
-  }
+  // sg: {
+  //   sources: [{ id: 'bm7-telegram-sg', url: bm7('TelegramSG') }]
+  // },
+  // us: {
+  //   sources: [
+  //     { id: 'bm7-telegram-us', url: bm7('TelegramUS') },
+  //     { id: 'bm7-hbo-usa', url: bm7('HBOUSA') },
+  //     { id: 'bm7-hulu-usa', url: bm7('HuluUSA') },
+  //     { id: 'bm7-us-media', url: bm7('USMedia') }
+  //   ]
+  // },
+  // eu: {
+  //   sources: [{ id: 'bm7-telegram-nl', url: bm7('TelegramNL') }]
+  // }
 } as const satisfies Record<string, CategoryConfig>
 
 export type Category = keyof typeof PIPELINE_CONFIG
@@ -122,13 +123,13 @@ export type Category = keyof typeof PIPELINE_CONFIG
  * 本地调试可替换为占位符。
  */
 export const REMOTE_BASE_URL =
-  process.env.PROVIDER_BASE_URL || 'https://raw.githubusercontent.com/OWNER/REPO/release/rules'
+  process.env.PROVIDER_BASE_URL || 'https://raw.githubusercontent.com/uyloal/aero/release/rules'
 
 /**
  * 仓库标识，用于自动生成多分发地址。
- * CI/CD 中通过 GITHUB_REPO_SLUG=owner/repo 注入。
+ * CI/CD 中通过 GITHUB_REPO_SLUG=uyloal/aero 注入。
  */
-const REPO_SLUG = process.env.GITHUB_REPO_SLUG || 'OWNER/REPO'
+const REPO_SLUG = process.env.GITHUB_REPO_SLUG || 'uyloal/aero'
 
 export interface RemoteVariant {
   suffix: string

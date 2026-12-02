@@ -129,7 +129,7 @@ export async function runBuilder(manifest: PipelineManifest, variant?: RemoteVar
   await $`mkdir -p ${DIST_DIR}`
 
   const suffix = variant?.suffix ?? 'raw'
-  const baseUrl = variant?.url ?? 'https://raw.githubusercontent.com/OWNER/REPO/release/rules'
+  const baseUrl = variant?.url ?? 'https://raw.githubusercontent.com/uyloal/aero/release/rules'
 
   const config = buildConfig(manifest, baseUrl)
 

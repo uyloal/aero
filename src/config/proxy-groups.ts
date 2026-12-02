@@ -18,7 +18,7 @@ export const PROXY_GROUPS = [
     type: 'url-test',
     icon: 'https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Speedtest.png',
     'include-all': true,
-    filter: '^(?!.*(?i:Relay)).*$',
+    filter: '^(?!.*(?i:Relay|Direct)).*$',
     url: 'https://www.gstatic.com/generate_204',
     interval: 300,
     tolerance: 50,
@@ -37,39 +37,6 @@ export const PROXY_GROUPS = [
     timeout: 5000
   },
   {
-    name: 'HK 香港',
-    type: 'url-test',
-    icon: 'https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Hong_Kong.png',
-    'include-all': true,
-    filter: '🇭🇰|HK|Hong|hong|香港|深港|沪港|京港|港',
-    url: 'http://www.gstatic.com/generate_204',
-    interval: 600,
-    tolerance: 0,
-    timeout: 5000
-  },
-  {
-    name: 'TW 台湾',
-    type: 'url-test',
-    icon: 'https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/China.png',
-    'include-all': true,
-    filter: '🇹🇼|TW|TWN|Taiwan|Taipei|taiwan|台湾|台灣|台北|台中|新北|彰化',
-    url: 'http://www.gstatic.com/generate_204',
-    interval: 600,
-    tolerance: 0,
-    timeout: 5000
-  },
-  {
-    name: 'JP 日本',
-    type: 'url-test',
-    icon: 'https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Japan.png',
-    'include-all': true,
-    filter: '🇯🇵|JP|Japan|japan|Tokyo|tokyo|日本|东京|大阪|京日|苏日|沪日|上日|川日|深日|广日|日',
-    url: 'http://www.gstatic.com/generate_204',
-    interval: 600,
-    tolerance: 0,
-    timeout: 5000
-  },
-  {
     name: 'SG 新加坡',
     type: 'url-test',
     icon: 'https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Singapore.png',
@@ -81,34 +48,11 @@ export const PROXY_GROUPS = [
     timeout: 5000
   },
   {
-    name: 'KR 韩国',
-    type: 'url-test',
-    icon: 'https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Korea.png',
-    'include-all': true,
-    filter: '🇰🇷|KR|Korea|korea|KOR|韩国|首尔|韩|韓|春川',
-    url: 'http://www.gstatic.com/generate_204',
-    interval: 600,
-    tolerance: 0,
-    timeout: 5000
-  },
-  {
     name: 'US 美国',
     type: 'url-test',
     icon: 'https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/United_States.png',
     'include-all': true,
     filter: '🇺🇸|US|USA|America|america|United States|美国|凤凰城|洛杉矶|西雅图|芝加哥|纽约|沪美|美',
-    url: 'http://www.gstatic.com/generate_204',
-    interval: 600,
-    tolerance: 0,
-    timeout: 5000
-  },
-  {
-    name: 'SA 南美',
-    type: 'url-test',
-    icon: 'https://fastly.jsdelivr.net/gh/Koolson/Qure@master/IconSet/Color/Brazil.png',
-    'include-all': true,
-    filter:
-      '🇧🇷|🇦🇷|🇨🇱|🇵🇪|🇨🇴|🇺🇾|BR|AR|CL|PE|CO|UY|Brazil|brazil|Argentina|argentina|Chile|chile|Peru|peru|Colombia|colombia|Uruguay|uruguay|巴西|阿根廷|智利|秘鲁|哥伦比亚|乌拉圭|圣保罗|里约|布宜诺斯艾利斯|圣地亚哥|南美',
     url: 'http://www.gstatic.com/generate_204',
     interval: 600,
     tolerance: 0,
@@ -134,14 +78,6 @@ export const PROXY_GROUPS = [
       '选择代理',
       '自动选择',
       '故障转移',
-      'HK 香港',
-      'TW 台湾',
-      'JP 日本',
-      'SG 新加坡',
-      'KR 韩国',
-      'US 美国',
-      'EU 欧洲',
-      'SA 南美'
     ],
     default: '选择代理'
   },
