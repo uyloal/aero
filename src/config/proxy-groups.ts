@@ -43,8 +43,10 @@ export const PROXY_GROUPS = [
     'include-all': true,
     filter: '🇸🇬|SG|Sing|sing|新加坡|狮城|沪新|京新|深新|杭新|广新',
     url: 'http://www.gstatic.com/generate_204',
+    lazy: true,
     interval: 600,
     tolerance: 0,
+    
     timeout: 5000
   },
   {
@@ -54,6 +56,7 @@ export const PROXY_GROUPS = [
     'include-all': true,
     filter: '🇺🇸|US|USA|America|america|United States|美国|凤凰城|洛杉矶|西雅图|芝加哥|纽约|沪美|美',
     url: 'http://www.gstatic.com/generate_204',
+    lazy: true,
     interval: 600,
     tolerance: 0,
     timeout: 5000
@@ -66,6 +69,7 @@ export const PROXY_GROUPS = [
     filter:
       '(?i)(🇬🇧|🇩🇪|🇫🇷|🇮🇹|🇪🇸|🇳🇱|🇧🇪|🇦🇹|🇨🇭|🇸🇪|🇳🇴|🇩🇰|🇫🇮|🇮🇪|🇵🇹|🇵🇱|uk|de|fr|it|es|nl|be|at|ch|se|no|dk|fi|ie|pt|pl|eu|europe|england|britain|germany|france|italy|spain|netherlands|belgium|austria|switzerland|sweden|norway|denmark|finland|ireland|portugal|poland|英国|德国|法国|意大利|西班牙|荷兰|比利时|奥地利|瑞士|瑞典|挪威|丹麦|芬兰|爱尔兰|葡萄牙|波兰|英|德|法|意|荷|比|奥|瑞|挪|丹|芬|爱|葡|波)',
     url: 'http://www.gstatic.com/generate_204',
+    lazy: true,
     interval: 600,
     tolerance: 0,
     timeout: 5000

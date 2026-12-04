@@ -33,7 +33,6 @@ export const BASE_CONFIG: Pick<
   'tcp-concurrent': true,
   'log-level': 'warning',
   ipv6: true,
-  'global-client-fingerprint': 'chrome',
   'external-controller': '127.0.0.1:9090',
   profile: {
     'store-selected': true,

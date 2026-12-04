@@ -121,50 +121,34 @@ export const DNS_CONFIG: DnsConfig = {
     "+.cfargotunnel.com"
   ],
   'default-nameserver': [
-    '223.5.5.5',
     '119.29.29.29',
-    '2400:3200::1',
-    '2400:3200:baba::1',
-    '2402:4e00::',
-    '2402:4e00:1::'
+    '223.5.5.5',
   ],
   nameserver: [
     'https://doh.pub/dns-query',
     'https://dns.alidns.com/dns-query',
-    'tcp://[2400:3200::1]:53',
-    'tcp://[2400:3200:baba::1]:53',
-    'tcp://[2402:4e00::]:53',
-    'tcp://[2402:4e00:1::]:53'
   ],
   'proxy-server-nameserver': [
     'https://doh.pub/dns-query',
     'https://dns.alidns.com/dns-query',
-    'tcp://[2400:3200::1]:53',
-    'tcp://[2400:3200:baba::1]:53',
-    'tcp://[2402:4e00::]:53',
-    'tcp://[2402:4e00:1::]:53'
   ],
   'nameserver-policy': {
     'geosite:cn': ['https://doh.pub/dns-query', 'https://dns.alidns.com/dns-query'],
     'geosite:private': ['https://doh.pub/dns-query', 'https://dns.alidns.com/dns-query'],
-    '+.google.com': 'https://dns.google/dns-query',
-    '+.youtube.com': 'https://dns.google/dns-query',
-    '+.twitter.com': 'https://dns.google/dns-query',
-    '+.x.com': 'https://dns.google/dns-query',
-    '+.github.com': 'https://dns.google/dns-query'
+    'geosite:gfw': ['https://1.1.1.1/dns-query', 'https://8.8.8.8/dns-query'],
+    '+.google.com': ['https://1.1.1.1/dns-query', 'https://8.8.8.8/dns-query'],
+    '+.youtube.com': ['https://1.1.1.1/dns-query', 'https://8.8.8.8/dns-query'],
+    '+.twitter.com': ['https://1.1.1.1/dns-query', 'https://8.8.8.8/dns-query'],
+    '+.x.com': ['https://1.1.1.1/dns-query', 'https://8.8.8.8/dns-query'],
+    '+.github.com': ['https://1.1.1.1/dns-query', 'https://8.8.8.8/dns-query'],
   },
   fallback: [
     'https://1.1.1.1/dns-query',
     'https://8.8.8.8/dns-query',
-    'tls://1.1.1.1:853',
-    'https://[2606:4700:4700::1111]/dns-query',
-    'https://[2001:4860:4860::8888]/dns-query',
-    'tls://[2606:4700:4700::1111]:853'
   ],
   'fallback-filter': {
     geoip: true,
     'geoip-code': 'CN',
-    geosite: ['gfw'],
     ipcidr: ['240.0.0.0/4', '0.0.0.0/32', '127.0.0.1/32'],
     domain: ['+.google.com', '+.facebook.com', '+.youtube.com', '+.twitter.com', '+.x.com']
   }

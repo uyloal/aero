@@ -18,7 +18,6 @@ export const CONFIG_SKELETON: Omit<MihomoConfig, 'rule-providers' | 'rules' | 'p
   ...BASE_CONFIG,
   dns: DNS_CONFIG,
   sniffer: SNIFFER_CONFIG,
-  listeners: LISTENERS_CONFIG,
   proxies: PROXIES,
   'proxy-providers': PROXY_PROVIDERS,
   'proxy-groups': PROXY_GROUPS
